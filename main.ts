@@ -74,7 +74,7 @@ export default class KeyboardFormatter extends Plugin {
         const selection = editor.getSelection();
         const words = selection.match(/\S+/g) || [];
         
-        editor.replaceSelection(words.map(word => `<kbd>${word}</kbd>`).join(" "));
+        editor.replaceSelection(words.map(word => `<kbd>${word}</kbd>`).join(" + "));
     }
 }
 
@@ -104,7 +104,7 @@ class KeyboardFormatterSettingTab extends PluginSettingTab {
         
         const lightCtrlKbd = lightPreviewContent.createEl('kbd', {cls: 'fkt-preview-kbd'});
         lightCtrlKbd.textContent = 'Ctrl';
-        lightPreviewContent.createSpan(' ');
+        lightPreviewContent.appendText(' + ');
         lightPreviewContent.createEl('kbd', {cls: 'fkt-preview-kbd', text: 'S'});
         
         // Dark theme preview
@@ -114,7 +114,7 @@ class KeyboardFormatterSettingTab extends PluginSettingTab {
         
         const darkCtrlKbd = darkPreviewContent.createEl('kbd', {cls: 'fkt-preview-kbd'});
         darkCtrlKbd.textContent = 'Ctrl';
-        darkPreviewContent.createSpan(' ');
+        darkPreviewContent.appendText(' + ');
         darkPreviewContent.createEl('kbd', {cls: 'fkt-preview-kbd', text: 'S'});
 
         // Update preview colors
