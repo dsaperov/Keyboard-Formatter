@@ -6,8 +6,6 @@
     color: var(--fkt-light-text-color, #333);
     border: 1px solid #ccc;
     border-radius: 3px;
-    padding: 2px 5px;
-    font-family: monospace;
     font-size: 0.9em;
 }
 
@@ -52,8 +50,6 @@
 
 .fkt-preview-kbd {
     border-radius: 3px;
-    padding: 2px 5px;
-    font-family: monospace;
     font-size: 0.9em;
     border: 1px solid;
     display: inline-block;
